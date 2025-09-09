@@ -4,3 +4,6 @@ NPM : 2406496201
 
 Kelas : PBP E
 
+Hobi : Tidur
+
+Jurusan : Sistem Informasi 
